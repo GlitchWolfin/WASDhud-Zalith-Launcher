@@ -7,8 +7,8 @@ A pro hud for Zalith Launcher
 # Como Baixar?
 
 1. baixe
-2. descompacte o arquivo zip
-3. importe no Zalith launcher
+3. descompacte o arquivo zip
+5. importe no Zalith launcher o .zip dentro da pasta
 
 # 🇺🇸
 
@@ -16,4 +16,4 @@ A pro hud for Zalith Launcher
 
 1. Download
 2. Descompact the zio archive
-3. Import it on Zalith Launcher
+3. Import it on Zalith Launcher the zip inside of the folder
